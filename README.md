@@ -315,6 +315,7 @@ The new ExamUI includes improved features such as:
 11. [Killercoda in-browser CKS Playground and Challenges](https://killercoda.com/killer-shell-cks) - FREE
 12. [CKS Self-Study Course](https://rx-m.com/cks-self-study-course/) - FREE
 13. [RX-M CKS Boot Camp](https://rx-m.com/training/certified-kubernetes-security-specialist-cks-boot-camp/)
+14. [KubernetesTrainer CKS path](https://kubernetestrainer.com/cks/) - a simulated cluster in the browser with CKS scenarios and a timed mock exam; free tier, Premium is paid
 
 #### Other CKS related repos
 
